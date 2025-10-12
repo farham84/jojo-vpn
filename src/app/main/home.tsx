@@ -1,8 +1,12 @@
 import { FaCheck } from "react-icons/fa";
+import BackgroundParticles from "../component/Background";
 
 export default function Main() {
   return (
     <>
+      <div className="absolute inset-0 -z-10">
+          <BackgroundParticles />
+      </div>
       <div id="home" className="">
         {/* هدر با تایپوگرافی */}
         <div dir="rtl" className=" mt-10 xl:mt-40 xl:mr-100 font-extrabold text-5xl tracking-wide text-center xl:text-right">

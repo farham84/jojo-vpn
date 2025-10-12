@@ -65,7 +65,7 @@ export default function NavBar() {
       سرویس ها
     </Link>
     <Link
-      href="/"
+      href="/tuturial"
       className="px-6 py-2 rounded-full hover:bg-yellow-400 hover:text-gray-900 transition duration-300"
     >
       آموزشات

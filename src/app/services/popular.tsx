@@ -1,6 +1,7 @@
 'use client'
 
 import React from "react";
+import BackgroundParticles from "../component/Background";
 
 const services = [
   {
@@ -64,8 +65,12 @@ export default function ServicesSection() {
 
 
   return (
-    <section className="py-20 px-6  bg-gradient-to-b from-gray-700 to-gray-700 relative overflow-hidden">
-      
+    <>
+    
+    <section className="py-20 px-6   ">
+      <div className="absolute inset-0 -z-10">
+      <BackgroundParticles />
+    </div>
       {/* هدر بخش */}
       <div className="text-center mb-20 relative transform ">
         <h2 className="text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 via-orange-400 to-yellow-500 animate-pulse inline-block ">
@@ -120,5 +125,6 @@ export default function ServicesSection() {
       </div>
 
     </section>
+    </>
   );
 }
